@@ -1,1 +1,5 @@
-Welcome to the UDOIT wiki!
+# Welcome to the UDOIT wiki!
+
+If you are struggling with some issues during the development process, feel free to consult the [Frequently Encountered Issues page](https://github.com/ucfopen/UDOIT/wiki/Frequently-Encountered-Errors)
+
+Happy Coding!
