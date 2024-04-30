@@ -1,5 +1,3 @@
-# Frequently Encountered Errors
-
 ## Changing Controller Code and Route Not Found
 During your stint of development on UDOIT, you will inevitably have to either change some code relating to an existing controller or add a new controller for some specific purpose. Upon doing either of those things, you will inevitably run into an error where your changes are either not registered, the dependency which you have injected is not recognized, or the newly added controller itself is not accessible. The solution for this issue is to clear the cache that Symfony sets up when you run your instance of UDOIT. If you are using Docker to run UDOIT, then simply run your database image, `cd` into your UDOIT repository, and run the following command in your terminal:
 
